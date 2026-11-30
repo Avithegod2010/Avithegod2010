@@ -227,3 +227,4 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0%3A202550%2C55%3A4E3270%2C100%3ABF4A5C&amp;height=108&amp;section=footer" alt="" width="100%" />
 </p>
+<!-- ruleset verification probe -->
